@@ -1,0 +1,135 @@
+/* Общие стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+body {
+    min-height: 100vh;
+    color: #2D1B46;
+    padding-top: 80px; /* Учитываем высоту header */
+    display: flex;
+    flex-direction: column;
+    background: #f5f5f5;
+}
+
+/* Шапка (header) */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 10px 2%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+}
+
+header nav ul {
+    display: flex;
+}
+
+header nav ul li {
+    position: relative;
+}
+
+header nav ul li a {
+    padding: 15px;
+    color: #2D1B46;
+    font-size: 20px;
+    display: block;
+}
+
+/* Выпадающее меню */
+nav ul li ul {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 180px;
+    z-index: 1100;
+    background: #FFC300;
+    color: #2D1B46;
+    display: none;
+    padding: 5px 0;
+    border-radius: 5px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+nav ul li ul li {
+    padding: 5px 15px;
+}
+
+nav ul li ul li a {
+    display: block;
+    color: #2D1B46;
+    font-size: 16px;
+}
+
+nav ul li ul li a:hover {
+    background: #FFD54F;
+    border-radius: 5px;
+}
+
+nav ul li:hover > ul {
+    display: block;
+}
+
+/* Основной контент */
+main {
+    margin-top: 40px; /* Отступ вниз после header */
+}
+
+
+/* Боковая панель (sidebar) */
+.sidebar {
+    height: 100vh;
+    background: #fff;
+    padding: 15px;
+}
+.sidebar a {
+   text-decoration: none;
+    color: #2D1B46;
+    padding: 10px;
+    display: block;
+}
+.sidebar a.active {
+    background: #FFC300; /* Желтый фон */
+    color: #fff; /* Цвет текста */
+    font-weight: bold; /* Можно сделать текст жирным */
+    border-radius: 5px; /* Закругленные углы */
+}
+.calendar {
+    background: #fff;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.calendar-header {
+    font-size: 20px;
+    font-weight: bold;
+    color: #2D1B46;
+}
+.calendar-table {
+    width: 100%;
+    text-align: center;
+}
+.calendar-table th, .calendar-table td {
+    padding: 5px;
+    font-size: 16px;
+    }
+.today {
+    background: #FFC300;
+    color: white;
+    border-radius: 50%;
+}
+.filter-section {
+    padding: 15px;
+    border-radius: 5px;
+}

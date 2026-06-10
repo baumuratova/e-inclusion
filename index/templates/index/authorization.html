@@ -1,0 +1,133 @@
+{% load static %}
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Einclusion.com - Жүйеге кіру</title>
+    <style>
+     body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background-color: #F4F6F8;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+    .container {
+        display: flex;
+        justify-content: center; /* Центрирует элементы по горизонтали */
+        align-items: center; /* Центрирует элементы по вертикали */
+        width: 100vw; /* Ширина контейнера на весь экран */
+        height: 100vh; /* Высота контейнера на весь экран */
+        background-color: white;
+        border-radius: 0;
+        overflow: hidden;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+    .left, .right {
+        height: 100%;
+        width: 50%; /* Каждый элемент занимает половину контейнера */
+        display: flex;
+        flex-direction: column; /* Чтобы содержимое было по вертикали */
+        justify-content: center; /* Центрирует содержимое по горизонтали */
+        align-items: center; /* Центрирует содержимое по вертикали */
+        box-sizing: border-box;
+        padding: 30px;
+    }
+    .left {
+        background-color:#FFC300;
+        color: white;
+    }
+    .right {
+        background-color: #fff;
+        color: white;
+    }
+    /* Стили для содержимого в .left */
+    .left img {
+        width: 100px;
+    }
+    .left h1 {
+        font-size: 36px;
+        margin: 20px 0;
+    }
+    .left p {
+        color: #fff;
+    }
+    /* Стили для содержимого в .right */
+    .right h2 {
+        margin-bottom: 20px;
+        color: #fff;
+    }
+    .input-group {
+        margin-bottom: 20px;
+        width: 100%;
+    }
+    .input-group input,
+    .button {
+        width: 100%; /* Ширина на 100% родительского контейнера */
+        padding: 15px; /* Увеличим внутренние отступы, чтобы элементы стали больше */
+        font-size: 16px; /* Увеличим размер шрифта */
+        border-radius: 5px; /* Сглаженные углы */
+        border: 1px solid #ccc; /* Легкая рамка */
+        margin-top: 10px; /* Отступ сверху для кнопки */
+        box-sizing: border-box; /* Учитывает padding в расчете ширины */
+    }
+    .button {
+        background-color: #FFC300;
+        color: #fff;
+        cursor: pointer;
+        transition: background-color 0.3s ease; /* Плавное изменение фона при наведении */
+    }
+    .button:hover {
+        background-color: #dba902;
+    }
+    .input-group input:focus {
+        outline: none;
+        box-shadow: 0 0 5px #007bff;
+    }
+    .link {
+        color: #FFC300;
+        text-decoration: none;
+        display: block;
+        margin-top: 10px;
+        text-align: right;
+    }
+    .link:hover {
+        text-decoration: underline;
+    }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="left">
+            <img src="{% static 'index/img/courses_img/icon.png'%}" alt="eTeacher Logo">
+            <h1>eInclusion</h1>
+            <p>eInclusion.com – Comprehensive educational environment through interactive courses, video lectures, practical tasks for Inclusive Education</p>
+        </div>
+        <div class="right">
+            <h2>Log in</h2>
+
+<form action="{% url 'authorization' %}" method="POST">
+    {% csrf_token %}
+    <div class="input-group">
+        <label for="username">User name*</label>
+        <input type="text" id="username" name="username" placeholder="User name" required>
+    </div>
+    <div class="input-group">
+        <label for="password">Password*</label>
+        <input type="password" id="password" name="password" placeholder="Password" required>
+    </div>
+    <button type="submit" class="button">Sign In</button>
+    {% if error %}
+        <p style="color:red;">{{ error }}</p>
+    {% endif %}
+    <a href="#" class="link">Forgot your password?</a>
+    <a href="{% url 'registration' %}" class="link">Registration</a>
+</form>
+        </div>
+    </div>
+</body>
+</html>

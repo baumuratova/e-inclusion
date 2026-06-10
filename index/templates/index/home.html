@@ -1,0 +1,222 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>eInclusion Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="{% static 'index/css/home_style.css'%}">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <h4 style="color:#2D1B46; font-size: 30px;">eInclusion</h4>
+    <nav>
+        <ul>
+            <li><a href=""><i class="fa-solid fa-bell"></i></a></li>
+            <li><a href=""><i class="fa-solid fa-house"></i></a>
+                <ul>
+                    <li><a href="#">Профиль</a></li>
+                    <li><a href="#">Баптаулар</a></li>
+                    <li><a href="#">Жүйеден шығу</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<div class="container-fluid mt-5">
+    <div class="row">
+        <!-- Sidebar -->
+ <!-- Boxes -->
+<div class="container mt-4"> <!-- Увеличил ширину контейнера -->
+    <div class="row">
+        <!-- Боковая панель с фильтрами -->
+        <div class="col-md-2">
+            <div class="filter-section">
+                <h5>Search</h5>
+                <input type="text" class="form-control mb-3" placeholder="Курстарды іздеу">
+
+                <h5>Types of breakdowns</h5>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" name="category" id="category1" checked>
+                    <label class="form-check-label" for="category1">Hearing impairment</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" name="category" id="category2">
+                    <label class="form-check-label" for="category2">Visual impairment</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" name="category" id="category3">
+                    <label class="form-check-label" for="category3">Autism spectrum disorder (ASD)</label>
+                </div>
+                <button class="btn btn-success mt-3">Select</button>
+            </div>
+        </div>
+
+
+        <!-- Main Content -->
+        <main class="col-md-10 p-4">
+            <div class="row">
+
+                <!-- Карточки курсов -->
+                <div class="col-md-9">
+                    <div class="row row-cols-1 row-cols-md-3 g-3">
+                        <!-- Курс 1 -->
+                        <div class="col">
+                            <div class="card h-100">
+                                <img src="{% static 'index/img/courses_img/python_icon.png' %}" alt="Курс 1" class="img_card"
+                                     style="width: 100%;height: 280px; display:block; margin: 0 auto;">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title mt-2">Fundamentals of programming</h5>
+                                    <button class="btn" type="button" style="background: #FFC300; color:#fff; --bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;" onclick="window.open('{% url 'lecture_py' %}', '_blank');">
+                                        Lecture
+                                    </button>
+                                    <button class="btn" type="button" style="background: #FFC300; color:#fff; --bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;">
+                                        Practice
+                                    </button>
+                                     <button class="btn" type="button" style="background: #FFC300; color:#fff; --bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;">
+                                        Exercise
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Курс 2 -->
+                        <div class="col">
+                            <div class="card h-100">
+                                <img src="{% static 'index/img/courses_img/htmlcss_icon.png' %}" alt="Курс 2" class="img_card"
+                                     style="width: 100%;height: 280px; display:block; margin: 0 auto;">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title mt-2">HTML & CSS</h5>
+                                    <button class="btn" type="button" style="background: #FFC300; color:#fff; --bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;">
+                                        Lecture
+                                    </button>
+                                    <button class="btn" type="button" style="background: #FFC300; color:#fff; --bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;">
+                                        Practice
+                                    </button>
+                                     <button class="btn" type="button" style="background: #FFC300; color:#fff; --bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;">
+                                        Exercise
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Курс 3 -->
+                        <div class="col">
+                            <div class="card h-100">
+                                <img src="{% static 'index/img/courses_img/javascript.png' %}" class="card-img-top" alt="Курс 3"
+                                     style="width: 100%;height: 280px; display:block; margin: 0 auto;">
+                                <div class="card-body text-center">
+                                    <h5 class="card-title mt-2">Fundamentals of programming</h5>
+                                    <button class="btn" type="button" style="background: #FFC300; color:#fff; --bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;">
+                                        Lecture
+                                    </button>
+                                    <button class="btn" type="button" style="background: #FFC300; color:#fff; --bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;">
+                                        Practice
+                                    </button>
+                                     <button class="btn" type="button" style="background: #FFC300; color:#fff; --bs-btn-padding-y: .25rem; --bs-btn-padding-x: .5rem; --bs-btn-font-size: .75rem;">
+                                        Exercise
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Календарь -->
+                <div class="col-md-3">
+                    <div class="calendar">
+                        <div class="calendar-header" id="calendar-month-year"></div>
+                        <table class="calendar-table">
+                            <thead>
+                                <tr>
+                                    <th>M</th>
+                                    <th>T</th>
+                                    <th>W</th>
+                                    <th>Th</th>
+                                    <th>F</th>
+                                    <th>S</th>
+                                    <th>Sun</th>
+                                </tr>
+                            </thead>
+                            <tbody id="calendar-body"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+        </main>
+
+    </div>
+</div>
+<script>
+function generateCalendar() {
+        const today = new Date();
+        const month = today.getMonth();
+        const year = today.getFullYear();
+
+        const monthNames = ["Қаңтар", "Ақпан", "Наурыз", "Сәуір", "Мамыр", "Маусым",
+            "Шілде", "Тамыз", "Қыркүйек", "Қазан", "Қараша", "Желтоқсан"];
+
+        document.getElementById("calendar-month-year").innerText = `${monthNames[month]} ${year}`;
+
+        const firstDay = new Date(year, month, 1).getDay();
+        const lastDate = new Date(year, month + 1, 0).getDate();
+
+        let calendarHTML = "";
+        let dayCount = 1;
+
+        for (let i = 0; i < 6; i++) {
+            let row = "<tr>";
+            for (let j = 0; j < 7; j++) {
+                if (i === 0 && j < (firstDay === 0 ? 6 : firstDay - 1)) {
+                    row += "<td></td>";
+                } else if (dayCount > lastDate) {
+                    row += "<td></td>";
+                } else {
+                    let classToday = (dayCount === today.getDate()) ? "today" : "";
+                    row += `<td class="${classToday}">${dayCount}</td>`;
+                    dayCount++;
+                }
+            }
+            row += "</tr>";
+            calendarHTML += row;
+            if (dayCount > lastDate) break;
+        }
+
+        document.getElementById("calendar-body").innerHTML = calendarHTML;
+    }
+    document.addEventListener("DOMContentLoaded", generateCalendar);
+    document.addEventListener("DOMContentLoaded", function() {
+    document.querySelectorAll(".nav-link").forEach(link => {
+        link.addEventListener("mouseover", function() {
+            this.style.color = "#FFC300";
+        });
+        link.addEventListener("mouseout", function() {
+            this.style.color = "#2D1B46";
+        });
+    });
+});
+document.querySelectorAll('.form-check-input').forEach(checkbox => {
+    checkbox.addEventListener('change', function() {
+        if (this.checked) {
+            document.querySelectorAll('.form-check-input').forEach(cb => {
+                if (cb !== this) cb.checked = false;
+            });
+        }
+    });
+});
+document.getElementById("resetButton").addEventListener("click", function () {
+        document.querySelectorAll('input[type="checkbox"]').forEach(checkbox => {
+            checkbox.checked = false; // Снимаем все отметки
+        });
+    });
+document.getElementById("category1").checked = true; // Возвращаем галочку для студентов
+
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

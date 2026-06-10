@@ -1,0 +1,109 @@
+{% load static %}
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тіркелу</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-image: linear-gradient(180deg, #85ACFF, #497EF0);
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+        .container {
+            display: flex;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            overflow: hidden;
+            max-width: 900px;
+            width: 100%;
+        }
+        .left {
+            background-color: #FFC300;
+            color: white;
+            padding: 30px;
+            width: 50%;
+        }
+        .left h2 {
+            font-size: 36px;
+        }
+        .left p {
+            margin: 10px 0;
+        }
+        .left ul {
+            list-style: none;
+            padding: 0;
+        }
+        .left ul li {
+            display: flex;
+            align-items: center;
+            margin: 10px 0;
+        }
+        .left ul li::before {
+            content: '✔️';
+            color: #4CAF50;
+            margin-right: 10px;
+        }
+        .right {
+            width: 50%;
+            padding: 30px;
+        }
+        .right h2 {
+            text-align: center;
+        }
+        .right form {
+            display: flex;
+            flex-direction: column;
+        }
+        .right form input {
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        .right form button {
+            padding: 10px;
+            background-color: #3371FF;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .right form button:hover {
+            background-color: #2277e6;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="left">
+            <h2>Инклюзивті білім беруде бағадарламалау💚</h2>
+            <p>Пайдалануы оңай орта</p>
+            <ul>
+                <li>Өз жетістігіңізді бақылаңыз</li>
+                <li>Мақсаттарыңызға жетіңіз</li>
+                <li>Жекелендірілген оқу жолын құрыңыз</li>
+                <li>Өз біліміңізді тексеріңіз</li>
+                <li>Кодтауды бізбен бірге үйреніңіз</li>
+                <li>Веб-сайттар және ойындар жасап үйреніңіз</li>
+            </ul>
+        </div>
+        <div class="right">
+            <h2>Тіркелу</h2>
+            <form action="#">
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Password" required>
+                <input type="text" placeholder="First Name" required>
+                <input type="text" placeholder="Last Name" required>
+                <button type="submit">Тіркелу</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

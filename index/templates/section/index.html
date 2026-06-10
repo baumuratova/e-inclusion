@@ -1,0 +1,73 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eTeacher Dashboard</title>
+    <link rel="stylesheet" href="{% static 'section/css/style.css'%}">
+</head>
+<body>
+    <div class="sidebar">
+        <h2>eTeacher</h2>
+        <ul>
+            <li>Басты бет</li>
+            <li>Оқу бағдарламалары</li>
+            <li>E-library</li>
+            <li>Цифрлық курстар</li>
+            <li>Қорытынды аттестаттау</li>
+        </ul>
+    </div>
+    <div class="main-content">
+        <h1>Ашық пән бағдарламасы (Syllabus)</h1>
+        <div class="courses">
+            <div class="course-card">
+                <img src="html5.png" alt="HTML5">
+                <h3>HTML5 негіздері</h3>
+                <p>3 модуль | 5 сабақ</p>
+                <button class="enter-btn">Пәнге кіру</button>
+            </div>
+            <div class="course-card">
+                <img src="python.png" alt="Python">
+                <h3>Python негіздері</h3>
+                <p>3 модуль | 3 сабақ</p>
+                <button class="enter-btn">Пәнге кіру</button>
+            </div>
+        </div>
+        <h2>Менің пәндерім (Syllabus)</h2>
+        <div class="my-courses">
+            <div class="my-course">
+                <h3>Python негіздері</h3>
+                <p>Программалау - 95%</p>
+            </div>
+            <div class="my-course">
+                <h3>HTML5 негіздері</h3>
+                <p>Программалау - 97%</p>
+            </div>
+        </div>
+    </div>
+    <div class="profile-section">
+        <h2>Профиль</h2>
+        <div class="profile">
+            <img src="profile.png" alt="Admin">
+            <h3>Admin Store</h3>
+            <p>Администратор</p>
+        </div>
+        <h3>Ақпан 2025</h3>
+        <div class="calendar">
+            <p>18</p>
+        </div>
+    </div>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+    const buttons = document.querySelectorAll(".enter-btn");
+
+    buttons.forEach(button => {
+        button.addEventListener("click", function () {
+            alert("Пәнге кіру батырмасы басылды!");
+        });
+    });
+});
+    </script>
+</body>
+</html>

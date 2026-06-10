@@ -1,0 +1,74 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    background-color: #121212;
+    color: white;
+}
+
+.sidebar {
+    width: 250px;
+    background: #1E1E1E;
+    padding: 20px;
+    height: 100vh;
+}
+
+.sidebar h2 {
+    color: #00BFFF;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    padding: 10px;
+    cursor: pointer;
+}
+
+.main-content {
+    flex-grow: 1;
+    padding: 20px;
+}
+
+.courses {
+    display: flex;
+    gap: 20px;
+}
+
+.course-card {
+    background: #222;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    width: 200px;
+}
+
+.course-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.enter-btn {
+    background: #00BFFF;
+    border: none;
+    padding: 10px;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.profile-section {
+    width: 250px;
+    background: #1E1E1E;
+    padding: 20px;
+    height: 100vh;
+    text-align: center;
+}
+
+.profile img {
+    width: 80px;
+    border-radius: 50%;
+}
